@@ -1,5 +1,3 @@
-# Azure AD B2C and DNN Synchronization Guide
-
 ## Overview
 
 This document explains how user profile data and role assignments are synchronized between Azure Active Directory B2C (Azure AD B2C) and DNN (DotNetNuke) Platform. The synchronization occurs through two primary mechanisms: **real-time synchronization during login** and **scheduled background synchronization**.
